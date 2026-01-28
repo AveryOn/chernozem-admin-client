@@ -1,0 +1,15 @@
+---
+import Footer from '~/components/footer/Footer.vue'
+import Header from '~/components/header/Header.vue'
+import Main from '~/components/main/Main.vue'
+//
+import BasicLayout from '~/layouts/BasicLayout.astro';
+---
+
+<BasicLayout>
+  <Header client:only="vue" slot="header" />
+
+  <Main client:only="vue"></Main>
+
+  <Footer client:only="vue" slot="footer" />
+</BasicLayout>

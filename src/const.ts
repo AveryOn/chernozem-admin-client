@@ -1,0 +1,10 @@
+import type { LocaleI18n } from './server-utils/astro-i18n'
+
+/** Код языка по умолчанию */
+export const BASE_LANG: LocaleI18n = 'en'
+
+/** Доступные коды языков */
+export const AVAILABLE_LANGUAGES: readonly LocaleI18n[] = [
+  'ru',
+  'en',
+] as const
