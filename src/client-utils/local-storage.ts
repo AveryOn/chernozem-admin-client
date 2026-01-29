@@ -3,6 +3,7 @@
  */
 export enum LocalStorageKeys {
   'panel-menu' = 'panel-menu',
+  'appearance-mode' = 'appearance-mode',
 }
 
 /** Записать значение в LocalStorage */
@@ -19,10 +20,10 @@ export function setValueToLocalStorage(key: LocalStorageKeys, value: any) {
 }
 
 /** Прочитать значение с LocalStorage */
-export function getValueFromLocalStorage<T>(key: LocalStorageKeys): T {
+export function getValueFromLocalStorage<T>(key: LocalStorageKeys): T | null {
   let value = localStorage.getItem(key)
   if (!value) {
-    return null as T
+    return null
   }
 
   // Если значение объект в строке то достать его

@@ -8,3 +8,10 @@ export const AVAILABLE_LANGUAGES: readonly LocaleI18n[] = [
   'ru',
   'en',
 ] as const
+
+/** Значения режима световой темы */
+export enum AppearanceMode {
+  light = 'light',
+  dark = 'dark',
+  system = 'system',
+}

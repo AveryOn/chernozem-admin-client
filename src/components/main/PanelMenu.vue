@@ -2,7 +2,8 @@
 import PanelMenu from 'primevue/panelmenu'
 import { onMounted, ref } from 'vue'
 import { useI18n } from 'vue-i18n'
-import { LocalStorageKeys, getValueFromLocalStorage, setValueToLocalStorage } from '~/client-utils/local-storage'
+
+import { getValueFromLocalStorage, LocalStorageKeys, setValueToLocalStorage } from '~/client-utils/local-storage'
 
 const { t: $t } = useI18n()
 
@@ -25,7 +26,7 @@ const items = ref([
     ],
     callback: () => {
       basicCallbackForPanelItem('statistics')
-    }
+    },
   },
 ])
 
@@ -49,8 +50,6 @@ function initExpandedPanelMenu() {
 onMounted(() => {
   initExpandedPanelMenu()
 })
-
-
 </script>
 
 <template>

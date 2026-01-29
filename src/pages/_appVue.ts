@@ -16,7 +16,7 @@ export default async (app: App) => {
     theme: {
       preset: Aura,
       options: {
-        darkModeSelector: '.my-app-dark',
+        darkModeSelector: '.app-dark',
       },
     },
   })

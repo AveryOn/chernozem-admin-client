@@ -1,12 +1,27 @@
 <script setup lang="ts">
 import ToggleSwitch from 'primevue/toggleswitch'
-import { ref } from 'vue'
+import { onMounted, ref } from 'vue'
 
-function toggleDarkMode() {
-  document.documentElement.classList.toggle('my-app-dark')
-}
+import { getValueFromLocalStorage, LocalStorageKeys, setValueToLocalStorage } from '~/client-utils/local-storage'
+import { AppearanceMode } from '~/const'
 
 const checked = ref(false)
+
+function toggleDarkMode(enabled: boolean) {
+  const theme = enabled ? AppearanceMode.dark : AppearanceMode.light
+  setValueToLocalStorage(LocalStorageKeys['appearance-mode'], theme)
+  document.documentElement.classList.toggle('app-dark')
+}
+
+onMounted(() => {
+  const appearanceMode = getValueFromLocalStorage<keyof typeof AppearanceMode>(LocalStorageKeys['appearance-mode'])
+  if (appearanceMode) {
+    if (appearanceMode === AppearanceMode.dark) {
+      checked.value = true
+      toggleDarkMode(true)
+    }
+  }
+})
 </script>
 
 <template>
@@ -15,5 +30,5 @@ const checked = ref(false)
       Chernozem.adm
     </h1>
   </div>
-  <ToggleSwitch v-model="checked" class="ml-auto" @change="toggleDarkMode" />
+  <ToggleSwitch v-model="checked" class="ml-auto" @update:model-value="toggleDarkMode" />
 </template>
