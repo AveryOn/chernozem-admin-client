@@ -14,6 +14,7 @@ function toggleDarkMode(enabled: boolean) {
 }
 
 onMounted(() => {
+  document.body.className += 'theme-red'
   const appearanceMode = getValueFromLocalStorage<keyof typeof AppearanceMode>(LocalStorageKeys['appearance-mode'])
   if (appearanceMode) {
     if (appearanceMode === AppearanceMode.dark) {
