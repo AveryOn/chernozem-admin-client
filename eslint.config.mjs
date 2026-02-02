@@ -32,6 +32,7 @@ export default antfu({
 }, {
   files: ['**/*.vue'],
   rules: {
+    'vue/html-closing-bracket-newline': 'off',
     'vue/block-order': ['error', { order: ['script', 'template', 'style'] }],
     'vue/component-api-style': ['error', ['script-setup']],
     'vue/component-name-in-template-casing': ['error', 'PascalCase', { registeredComponentsOnly: false }],
