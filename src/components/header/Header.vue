@@ -1,28 +1,9 @@
 <script setup lang="ts">
 import ToggleSwitch from 'primevue/toggleswitch'
-import { onMounted, ref } from 'vue'
 
-import { getValueFromLocalStorage, LocalStorageKeys, setValueToLocalStorage } from '~/client-utils/local-storage'
-import { AppearanceMode } from '~/const'
+import { useAppStore } from '~/client-stores/app.store'
 
-const checked = ref(false)
-
-/** Переключить световую схему */
-function toggleDarkMode(enabled: boolean) {
-  const theme = enabled ? AppearanceMode.dark : AppearanceMode.light
-  setValueToLocalStorage(LocalStorageKeys['appearance-mode'], theme)
-  document.documentElement.classList.toggle('app-dark')
-}
-
-onMounted(() => {
-  const appearanceMode = getValueFromLocalStorage<keyof typeof AppearanceMode>(LocalStorageKeys['appearance-mode'])
-  if (appearanceMode) {
-    if (appearanceMode === AppearanceMode.dark) {
-      checked.value = true
-      toggleDarkMode(true)
-    }
-  }
-})
+const appStore = useAppStore()
 </script>
 
 <template>
@@ -31,5 +12,8 @@ onMounted(() => {
       Chernozem.adm
     </h1>
   </div>
-  <ToggleSwitch v-model="checked" class="ml-auto" size="small" @update:model-value="toggleDarkMode" />
+  <div class="ml-auto flex items-center justify-center gap-[9px] rounded-[14px] bg-[--example-var] px-[6px] py-[4px]">
+    <i class="pi pi-moon color-[#fff]"></i>
+    <ToggleSwitch v-model="appStore.enableDarkTheme" size="small" @update:model-value="appStore.toggleDarkMode" />
+  </div>
 </template>

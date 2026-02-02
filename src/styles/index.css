@@ -1,7 +1,29 @@
 @import url('https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&family=WDXL+Lubrifont+TC&display=swap');
 
+:root {
+  --example-var: #6365f1a4;
+}
+
 body {
   font-family: 'Montserrat', sans-serif;
   font-weight: 400;
   font-style: normal;
+}
+
+html,
+body,
+.app,
+.app * {
+  transition:
+    background-color 0.4s ease,
+    color 0.4s ease,
+    border-color 0.4s ease;
+}
+
+.app-dark {
+  --example-var: #6365f16b;
+  transition:
+    background-color 0.4s ease,
+    color 0.4s ease,
+    border-color 0.4s ease;
 }

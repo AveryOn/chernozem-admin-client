@@ -1,5 +1,20 @@
 <script setup lang="ts">
-//
+import { onMounted } from 'vue'
+
+import { useAppStore } from '~/client-stores/app.store'
+import { AppearanceMode } from '~/const'
+
+const appStore = useAppStore()
+
+onMounted(() => {
+  const appearanceMode = appStore.getAppearanceMode()
+  if (appearanceMode) {
+    if (appearanceMode === AppearanceMode.dark) {
+      appStore.enableDarkTheme = true
+      appStore.toggleDarkMode(true)
+    }
+  }
+})
 </script>
 
 <template>

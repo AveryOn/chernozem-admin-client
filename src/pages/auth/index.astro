@@ -1,0 +1,9 @@
+---
+import Main from '~/components/main/Main.vue'
+import BasicLayout from '~/layouts/BasicLayout.astro';
+---
+
+
+<BasicLayout enablePanelMenu={false}>
+  <Main client:only="vue">AUTH</Main>
+</BasicLayout>
