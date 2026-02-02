@@ -15,3 +15,12 @@ export enum AppearanceMode {
   dark = 'dark',
   system = 'system',
 }
+
+/** Все url пути в приложении */
+export enum AppUrlPaths {
+  '/dashboard' = '/dashboard',
+  '/statistics' = '/statistics',
+  '/statistics/clients' = '/statistics/clients',
+  '/clients' = '/clients',
+  '/clients/invitations' = '/clients/invitations',
+}

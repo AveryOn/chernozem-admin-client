@@ -7,6 +7,7 @@ import { AppearanceMode } from '~/const'
 
 const checked = ref(false)
 
+/** Переключить световую схему */
 function toggleDarkMode(enabled: boolean) {
   const theme = enabled ? AppearanceMode.dark : AppearanceMode.light
   setValueToLocalStorage(LocalStorageKeys['appearance-mode'], theme)
@@ -14,7 +15,6 @@ function toggleDarkMode(enabled: boolean) {
 }
 
 onMounted(() => {
-  document.body.className += 'theme-red'
   const appearanceMode = getValueFromLocalStorage<keyof typeof AppearanceMode>(LocalStorageKeys['appearance-mode'])
   if (appearanceMode) {
     if (appearanceMode === AppearanceMode.dark) {
@@ -31,5 +31,5 @@ onMounted(() => {
       Chernozem.adm
     </h1>
   </div>
-  <ToggleSwitch v-model="checked" class="ml-auto" @update:model-value="toggleDarkMode" />
+  <ToggleSwitch v-model="checked" class="ml-auto" size="small" @update:model-value="toggleDarkMode" />
 </template>
