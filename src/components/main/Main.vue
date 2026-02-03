@@ -1,12 +1,12 @@
 <script setup lang="ts">
-import { onMounted } from 'vue'
+import { onBeforeMount } from 'vue'
 
 import { useAppStore } from '~/client-stores/app.store'
 import { AppearanceMode } from '~/const'
 
 const appStore = useAppStore()
 
-onMounted(() => {
+onBeforeMount(() => {
   const appearanceMode = appStore.getAppearanceMode()
   if (appearanceMode) {
     if (appearanceMode === AppearanceMode.dark) {
