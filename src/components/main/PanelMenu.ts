@@ -18,6 +18,13 @@ export default function usePanelMenu() {
 
   const items = ref([
     {
+      label: $t('Profile'),
+      key: 'profile',
+      icon: 'pi pi-user',
+      url: AppUrlPaths['/profile'],
+      callback: () => { },
+    },
+    {
       label: $t('Dashboard'),
       key: 'dashboard',
       icon: 'pi pi-desktop',

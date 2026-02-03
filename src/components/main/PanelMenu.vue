@@ -10,8 +10,8 @@ const { expandedPanelItems, items } = usePanelMenu()
   <div class="card flex justify-center">
     <PanelMenu :model="items" class="w-[260px]" :expanded-keys="expandedPanelItems">
       <template #item="{ item }">
-        <a class="flex cursor-pointer items-center px-4 py-2 hover:bg-[#2e2e2e]" :href="item.url"
-          @click="item.callback">
+        <a class="flex cursor-pointer items-center rounded-[4px] px-4 py-[6px] hover:bg-[--hover-panel-menu]"
+          :href="item.url" @click="item.callback">
           <span :class="item.icon" />
           <span class="ml-[8px] text-[14px]">{{ item.label }}</span>
           <span v-if="item.items" class="pi pi-angle-down text-primary ml-auto" />

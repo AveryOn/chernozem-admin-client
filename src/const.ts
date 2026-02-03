@@ -23,4 +23,5 @@ export enum AppUrlPaths {
   '/statistics/clients' = '/statistics/clients',
   '/clients' = '/clients',
   '/clients/invitations' = '/clients/invitations',
+  '/profile' = '/profile',
 }

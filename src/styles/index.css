@@ -1,7 +1,8 @@
 @import url('https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&family=WDXL+Lubrifont+TC&display=swap');
 
 :root {
-  --example-var: #6365f1a4;
+  --bg-color-switch-theme-mode: #6365f1a4;
+  --hover-panel-menu: #2e2e2e28;
 }
 
 body {
@@ -21,7 +22,9 @@ body,
 }
 
 .app-dark {
-  --example-var: #6365f16b;
+  --bg-color-switch-theme-mode: #6365f16b;
+  --hover-panel-menu: #2e2e2e;
+
   transition:
     background-color 0.4s ease,
     color 0.4s ease,

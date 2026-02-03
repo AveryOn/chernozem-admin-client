@@ -12,7 +12,8 @@ const appStore = useAppStore()
       Chernozem.adm
     </h1>
   </div>
-  <div class="ml-auto flex items-center justify-center gap-[9px] rounded-[14px] bg-[--example-var] px-[6px] py-[4px]">
+  <div
+    class="ml-auto flex items-center justify-center gap-[9px] rounded-[14px] bg-[--bg-color-switch-theme-mode] px-[6px] py-[4px]">
     <i class="pi pi-moon color-[#fff]"></i>
     <ToggleSwitch v-model="appStore.enableDarkTheme" size="small" @update:model-value="appStore.toggleDarkMode" />
   </div>
