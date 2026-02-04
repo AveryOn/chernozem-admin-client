@@ -86,7 +86,7 @@ function hideHint(field: FormKey) {
             />
           <label for="email-input" class>{{ $t('Email') }}</label>
         </FloatLabel>
-        <span id="email-hint" class="text-[13px]">{{ formErrorMsg.email }}</span>
+        <span id="email-hint" class="text-[13px] text-[--danger-fg]">{{ formErrorMsg.email }}</span>
       </div>
 
       <div class="relative">
@@ -111,12 +111,12 @@ function hideHint(field: FormKey) {
           </IconField>
           <label for="password-input" class>{{ $t('Password') }}</label>
         </FloatLabel>
-        <span id="password-hint" class="text-[13px]">{{ formErrorMsg.password }}</span>
+        <span id="password-hint" class="text-[13px] text-[--danger-fg]">{{ formErrorMsg.password }}</span>
       </div>
     </div>
 
     <Button
-      class="button py-[2px!] px-[18px]! mt-[20px] ml-auto mr-[24px] text-[14px]!"
+      class="button py-[2px!] px-[18px]! mt-[24px] ml-auto mr-[24px] text-[14px]!"
       :label="$t('Continue')"
       icon="pi pi-arrow-circle-right"
       icon-pos="right"
@@ -129,14 +129,14 @@ function hideHint(field: FormKey) {
 #email-hint {
   position: absolute;
   width: max-content;
-  left: 2%;
+  left: 40%;
   bottom: 10%;
 }
 
 #password-hint {
   position: absolute;
   width: max-content;
-  left: 2%;
+  left: 40%;
   bottom: 10%;
 }
 
