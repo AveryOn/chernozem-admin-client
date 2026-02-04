@@ -4,5 +4,11 @@
   "Dashboard": "Dashboard",
   "Invitations": "Invitations",
   "Clients": "Clients",
-  "Profile": "Profile"
+  "Profile": "Profile",
+  "Doesn't look like Email": "Doesn't look like Email",
+  "The password is too short": "The password is too short",
+  "Entrance": "Entrance",
+  "Continue": "Continue",
+  "Email": "Email",
+  "Password": "Password"
 }

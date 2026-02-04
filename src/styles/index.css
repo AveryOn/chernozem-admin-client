@@ -3,6 +3,13 @@
 :root {
   --bg-color-switch-theme-mode: #6365f1a4;
   --hover-panel-menu: #2e2e2e28;
+  --b-color: #afaeae;
+  --block-bg-color: #e2e3f5b6;
+  --shadow-1: rgba(0, 0, 0, 0.16) 0px 1px 4px;
+  --shadow-2: rgba(0, 0, 0, 0.24) 0px 3px 8px;
+  --shadow-3: rgba(0, 0, 0, 0.1) 0px 4px 12px;
+  --shadow-4: rgba(50, 50, 93, 0.25) 0px 6px 12px -2px, rgba(0, 0, 0, 0.3) 0px 3px 7px -3px;
+  --shadow-5: rgba(50, 50, 93, 0.164) 0px 50px 100px -20px, rgba(0, 0, 0, 0.3) 0px 30px 60px -30px;
 }
 
 body {
@@ -16,6 +23,7 @@ body,
 .app,
 .app * {
   transition:
+    box-shadow 0.4s ease,
     background-color 0.4s ease,
     color 0.4s ease,
     border-color 0.4s ease;
@@ -24,8 +32,16 @@ body,
 .app-dark {
   --bg-color-switch-theme-mode: #6365f16b;
   --hover-panel-menu: #2e2e2e;
+  --b-color: #4e4e4e;
+  --block-bg-color: #2e2e2e;
+  --shadow-1: rgba(255, 255, 255, 0.08) 0px 1px 4px;
+  --shadow-2: rgba(0, 0, 0, 0.7) 0px 3px 8px;
+  --shadow-3: rgba(0, 0, 0, 0.8) 0px 4px 12px;
+  --shadow-4: rgba(0, 0, 0, 0.8) 0px 6px 12px -2px, rgba(255, 255, 255, 0.06) 0px 3px 7px -3px;
+  --shadow-5: rgba(0, 0, 0, 0.9) 0px 50px 100px -20px, rgba(0, 0, 0, 0.6) 0px 30px 60px -30px;
 
   transition:
+    box-shadow 0.4s ease,
     background-color 0.4s ease,
     color 0.4s ease,
     border-color 0.4s ease;

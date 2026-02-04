@@ -25,3 +25,6 @@ export enum AppUrlPaths {
   '/clients/invitations' = '/clients/invitations',
   '/profile' = '/profile',
 }
+
+/** Минимальная допустимая длина пароля */
+export const MIN_LENGTH_PASSWORD = 8

@@ -8,7 +8,7 @@ const appStore = useAppStore()
 
 <template>
   <div class="h-max w-max">
-    <h1 class="rounded-[4px] bg-[#2e2e2e] px-[6px] py-[2px] text-[#FFFF]">
+    <h1 class="select-none rounded-[4px] bg-[#2e2e2e] px-[6px] py-[2px] text-[#FFFF]">
       Chernozem.adm
     </h1>
   </div>

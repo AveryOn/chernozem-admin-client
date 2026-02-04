@@ -2,16 +2,7 @@ import EnLocale from '~/locales/en.json'
 import RuLocale from '~/locales/ru.json'
 
 import type { BASE_LANG } from '../const'
-// import type { OmitFirstArg } from './type-helpers'
-
-// import { flattenObject } from './flatten-object'
-
 /**
- * Вспомогательная функция для превращения глубокого объекта в плоский с поддержкой типизации всех ключей
- */
-
-/**
- * Вот эту жесть сделал человек явно не здоровый
  * Референс: https://stackoverflow.com/a/66620803/8628377
  */
 type Flatten<T extends object> = object extends T ? object : {

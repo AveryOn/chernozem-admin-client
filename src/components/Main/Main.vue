@@ -6,7 +6,7 @@ import { AppearanceMode } from '~/const'
 
 const appStore = useAppStore()
 
-onBeforeMount(() => {
+onBeforeMount(async () => {
   const appearanceMode = appStore.getAppearanceMode()
   if (appearanceMode) {
     if (appearanceMode === AppearanceMode.dark) {

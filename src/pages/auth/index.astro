@@ -1,9 +1,14 @@
 ---
-import Main from '~/components/main/Main.vue'
+import SignInForm from '~/components/Main/Auth/SignInForm.vue'
+import Main from '~/components/Main/Main.vue'
 import BasicLayout from '~/layouts/BasicLayout.astro';
 ---
 
 
 <BasicLayout enablePanelMenu={false}>
-  <Main client:only="vue">AUTH</Main>
+  <Main client:only="vue">
+    <div class="h-[90vh] w-[100vw] flex items-center justify-center">
+      <SignInForm client:only="vue"></SignInForm>
+    </div>
+  </Main>
 </BasicLayout>

@@ -4,5 +4,11 @@
   "Dashboard": "Панель управления",
   "Invitations": "Приглашения",
   "Clients": "Клиенты",
-  "Profile": "Профиль"
+  "Profile": "Профиль",
+  "Doesn't look like Email": "Не похоже на Email",
+  "The password is too short": "Пароль слишком короткий",
+  "Entrance": "Вход",
+  "Continue": "Продолжить",
+  "Email": "Эл. почта",
+  "Password": "Пароль"
 }

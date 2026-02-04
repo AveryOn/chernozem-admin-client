@@ -32,6 +32,7 @@ export default antfu({
 }, {
   files: ['**/*.vue'],
   rules: {
+    'no-throw-literal': 'off',
     'vue/html-closing-bracket-newline': 'off',
     'vue/block-order': ['error', { order: ['script', 'template', 'style'] }],
     'vue/component-api-style': ['error', ['script-setup']],
@@ -50,5 +51,6 @@ export default antfu({
     'vue/require-default-prop': 'off',
     'vue/require-macro-variable-name': ['error', { defineProps: 'props', defineEmits: 'emit', defineSlots: 'slots', useSlots: 'slots', useAttrs: 'attrs' }],
     'vue/require-typed-ref': 'error',
+    'style/indent-binary-ops': 'off',
   },
 })
