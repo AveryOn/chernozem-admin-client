@@ -98,15 +98,15 @@ function hideHint(field: FormKey) {
               size="small"
               v-model="form.password"
               variant="filled"
-              type="password"
+              :type="isShowPassword ? 'text' : 'password'"
               autocomplete="current-password"
               @focus="() => hideHint('password')"
               @blur="() => validateField('password')"
             />
             <InputIcon
               @click="isShowPassword = !isShowPassword"
-              class="pi pi-eye mr-[8px] cursor-pointer scale-[1.4]"
-              :class="isShowPassword ? 'pi-eye' : 'pi-eye-slash'"
+              class="pi mr-[8px] cursor-pointer scale-[1.4]"
+              :class="isShowPassword ? 'pi-eye-slash' : 'pi-eye'"
             />
           </IconField>
           <label for="password-input" class>{{ $t('Password') }}</label>
