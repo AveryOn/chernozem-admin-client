@@ -1,4 +1,5 @@
 import node from '@astrojs/node'
+import react from '@astrojs/react'
 import vue from '@astrojs/vue'
 import { defineConfig, envField } from 'astro/config'
 import UnoCSS from 'unocss/astro'
@@ -11,16 +12,12 @@ export default defineConfig({
   server: {
     port: 4321,
   },
-  integrations: [
-    vue({
-      appEntrypoint: '/src/pages/_appVue',
-      devtools: false,
-    }),
-
-    UnoCSS({
-      injectReset: '@unocss/reset/tailwind.css',
-    }),
-  ],
+  integrations: [vue({
+    appEntrypoint: '/src/pages/_appVue',
+    devtools: false,
+  }), UnoCSS({
+    injectReset: '@unocss/reset/tailwind.css',
+  }), react()],
   // env-validator
   env: {
     schema: {
