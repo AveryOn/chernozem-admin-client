@@ -16,6 +16,7 @@ export default antfu({
     '**/*.script.astro',
     '.astro/**/*',
     '.open-api/**/**',
+    './scripts/**/*',
   ],
 }, {
   rules: {
@@ -52,5 +53,6 @@ export default antfu({
     'vue/require-macro-variable-name': ['error', { defineProps: 'props', defineEmits: 'emit', defineSlots: 'slots', useSlots: 'slots', useAttrs: 'attrs' }],
     'vue/require-typed-ref': 'error',
     'style/indent-binary-ops': 'off',
+    'no-console': 'off,',
   },
 })
