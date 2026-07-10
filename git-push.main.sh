@@ -7,4 +7,4 @@ TEXT="${*:-update}"
 
 git add .
 git commit -m "[$DATE] $TEXT"
-git push origin main
+git push origin_2 main
